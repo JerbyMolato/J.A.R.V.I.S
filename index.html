@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#030b16">
+
+    <title>J.A.R.V.I.S. | Personal AI</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/ai.js"></script>
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- HEADER -->
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-icon">J</div>
+            <div>
+                <h2>J.A.R.V.I.S.</h2>
+                <small>PERSONAL INTELLIGENCE SYSTEM</small>
+            </div>
+        </div>
+
+        <div class="top-status">
+            <span class="online-dot"></span>
+            SYSTEM ONLINE
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-layout">
+
+        <!-- LEFT PANEL -->
+        <section class="left-panel">
+
+            <div class="system-label">
+                <span class="small-dot"></span>
+                CORE SYSTEM
+            </div>
+
+            <div class="reactor-container" id="reactor">
+
+                <div class="orbit orbit-1"></div>
+                <div class="orbit orbit-2"></div>
+                <div class="orbit orbit-3"></div>
+                <div class="orbit orbit-4"></div>
+
+                <div class="reactor-core">
+                    <div class="core-inner">
+                        <span>J</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <h1>J.A.R.V.I.S.</h1>
+
+            <p class="subtitle">
+                JUST A RATHER VERY INTELLIGENT SYSTEM
+            </p>
+
+            <div class="system-message" id="system-message">
+                AWAITING YOUR COMMAND
+            </div>
+
+            <div class="system-info">
+                <div>
+                    <small>AI ENGINE</small>
+                    <strong id="engine-status">LOCAL COMMANDS</strong>
+                </div>
+
+                <div>
+                    <small>MEMORY</small>
+                    <strong id="memory-status">ACTIVE</strong>
+                </div>
+
+                <div>
+                    <small>VOICE</small>
+                    <strong id="voice-status">READY</strong>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RIGHT PANEL -->
+        <section class="right-panel">
+
+            <div class="panel-header">
+                <div>
+                    <h3>COMMUNICATION TERMINAL</h3>
+                    <small>SECURE USER INTERFACE</small>
+                </div>
+
+                <button id="clear-button" class="clear-button">
+                    CLEAR
+                </button>
+            </div>
+
+            <div class="chat-box" id="chat-box">
+
+                <div class="message jarvis-message">
+                    <div class="message-name">J.A.R.V.I.S.</div>
+                    <p>
+                        Good day, Sir. I am JARVIS, your personal
+                        assistant. All basic systems are operational.
+                        How may I assist you?
+                    </p>
+                    <small>INITIALIZATION COMPLETE</small>
+                </div>
+
+            </div>
+
+            <div class="typing-indicator" id="typing-indicator">
+                JARVIS IS PROCESSING...
+            </div>
+
+            <div class="input-container">
+
+                <button id="mic-button" class="mic-button"
+                    title="Activate microphone">
+                    🎙
+                </button>
+
+                <input
+                    id="user-input"
+                    type="text"
+                    placeholder="Enter your command, Sir..."
+                    autocomplete="off"
+                >
+
+                <button id="send-button" class="send-button">
+                    SEND
+                </button>
+
+            </div>
+
+            <div class="input-footer">
+                <span>ENTER TO SEND</span>
+                <span>VOICE INPUT AVAILABLE</span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- QUICK COMMANDS -->
+    <section class="quick-section">
+
+        <div class="section-heading">
+            <h3>QUICK COMMANDS</h3>
+            <small>AVAILABLE SYSTEM FUNCTIONS</small>
+        </div>
+
+        <div class="quick-grid">
+
+            <button class="quick-command" data-command="What time is it?">
+                <span>◷</span>
+                <strong>TIME</strong>
+            </button>
+
+            <button class="quick-command" data-command="What is today's date?">
+                <span>▦</span>
+                <strong>DATE</strong>
+            </button>
+
+            <button class="quick-command" data-command="Tell me a joke">
+                <span>✧</span>
+                <strong>JOKE</strong>
+            </button>
+
+            <button class="quick-command" data-command="What can you do?">
+                <span>⌘</span>
+                <strong>HELP</strong>
+            </button>
+
+            <button class="quick-command" data-command="Open Google">
+                <span>◎</span>
+                <strong>GOOGLE</strong>
+            </button>
+
+            <button class="quick-command" data-command="System status">
+                <span>◈</span>
+                <strong>STATUS</strong>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <span>J.A.R.V.I.S. PERSONAL AI SYSTEM</span>
+        <span id="clock">00:00:00</span>
+        <span>VERSION 1.0.0</span>
+    </footer>
+
+</div>
+
+<script src="js/memory.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/commands.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
